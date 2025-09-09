@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+            <h2>Hermann <strong>HOUEDEGNON</strong></h2>
+            <nav>
+                    <a href="">Accueil</a>
+                    <a href="#a_propos">A propos</a>
+                    <a href="#projet">Projets</a>
+                    <a href="#competences">Compétences</a>
+                    <a href="#contact">Contact</a>
+            </nav>
+    </header>
+        <div id="accueil">
+            <div class="presentation-text">
+                <p>
+                  Je suis <span class="special">Hermann</span>,développeur en devenir passioné par le web et le design !
+                </p>
+                <button class="submit-btn">Voir mes projets</button>
+            </div>
+            <div class="presentation-image" id="presentation-image">
+                <img src="imagesS.jpg" width="500" height="500">
+            </div>
+        </div>
+        <div id="a_propos">
+           <h2 class="title"><strong class="special">A propos</strong></h2>
+           <div class="about-content">
+             <div class="about-text">
+                 <p>
+                    Je suis <strong class="special">Hermann HOUEDEGNON </strong>,passioné par la création de site web moderne et interactifs.</p>
+                    <p>Je suis étudiant en <strong >développement web</strong>, et je cherche à ameliorer mes compétences en JavaScript, HTML et CSS.</p>
+                    <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+                 <button class="submit-btn">Telecharger mon CV</button>
+             </div>
+             <div class="about-image" id="presentation-image">
+                <img src="ImageHermann.jpg" width="200" height="200">
+             </div>
+           </div> 
+        </div>
+        <h2 id="h2"> <strong class="special">Mes projets</strong></h2>
+        <div id="projet">
+            <div class="projet-list"></div>
+              <div class="projet-item">
+                <p class="description">
+                    Mini jeu en ligne
+                </p>
+                <p class="competences">
+                    HTML, CSS, Javascript
+                </p>
+                <button type="submit" class="submit-btn">Voir le projet</button>
+
+              </div>
+              <div class="projet-item">
+                <p class="description">
+                    Gestion de stock
+                </p>
+                <p class="competences">
+                    HTML, CSS, Javascript
+                </p>
+                <button type="submit" class="submit-btn" >Voir le projet</button>
+              </div> 
+              <div class="projet-item">
+                <p class="description">
+                    Site web 
+                </p>
+                <p class="competences">
+                    PHP, BOOSTRAP, Javascript
+                </p>
+                <button type="submit" class="submit-btn">Voir le projet</button>
+              </div>   
+            </div>    
+        </div>
+
+        <div id="competences">
+            <h2>Mes Compétences</h2>
+            <div class="competences-card">
+                <div class="card">
+                <h3>Soft Skills</h3>
+                <div class="skill">
+                    <div class="skill-name">Gestion de projet</div>
+                    <div class="progress-bar"><div class="progress-fill gestion"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">Résoluton de problème</div>
+                    <div class="progress-bar"><div class="progress-fill resolution"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">Adaptativité</div>
+                    <div class="progress-bar"><div class="progress-fill adaptativite"></div></div>
+                </div>
+              </div>
+                <div class="card">
+                <h3>Hard Skills</h3>
+                <div class="skill">
+                    <div class="skill-name">HTML</div>
+                    <div class="progress-bar"><div class="progress-fill html"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">CSS</div>
+                    <div class="progress-bar"><div class="progress-fill css"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">JavaScript</div>
+                    <div class="progress-bar"><div class="progress-fill js"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">VS Code</div>
+                    <div class="progress-bar"><div class="progress-fill vscode"></div></div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div id="contact">
+            <h2> Vous avez un projet pour moi <strong class="special">ou en tete ?</strong> </h2>
+            <h2>N'hesitez pas à me <strong class="special">contacter</strong></h2>
+            <div>
+                <form class="formulaire">
+                    <div class="form-row">
+                        <input type="text" name="prenom" id="prenom" placeholder="Votre prénom" required>
+                        <input type="text" name="nom" id="nom" placeholder="Votre nom" required>
+                    </div>
+                        <input type="text" name="projet" placeholder="Votre sujet" required>  
+                        <textarea name="message" id="message" rows="5" placeholder="Ecrivez votre message ici" required></textarea>   
+                        <button type="submit">Envoyer</button> 
+                </form>
+            </div>
+
+        </div>
+        <footer>
+                <p>Designed by <strong class="special">Hermann</strong> with HTML, CSS, JS</p> 
+                <p>Tous droits reservés - 2025</p>
+        </footer>
+    <script src="script.js"></script> 
+</body>
+</html>
